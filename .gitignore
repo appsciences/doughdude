@@ -1,0 +1,10 @@
+.env
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+functions/node_modules/
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins-dependencies
+mobile/ios/Pods/
+mobile/ios/.symlinks/
