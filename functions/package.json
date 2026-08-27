@@ -1,0 +1,31 @@
+{
+  "name": "doughdude-functions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "local": "node run-local.js",
+    "local:send": "node run-local.js --send"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.3.0",
+    "firebase-functions": "^7.3.2",
+    "plaid": "^46.0.0",
+    "twilio": "^6.1.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1",
+    "jest": "^29.0.0"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/__tests__/**/*.test.js"
+    ]
+  }
+}
